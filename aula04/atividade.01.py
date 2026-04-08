@@ -9,10 +9,3 @@ else:
 
 
     #oerador AND e OR
-    usuario = input (" Nome: ")
-    senha = input (" Senha: ")
-
-    if usuario == " admin " or senha ==" 1234":
-        print ( "login realizado com sucesso")
-    else:
-        print(" Usuario ou senha incorretos ")
